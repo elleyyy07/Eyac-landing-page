@@ -1,10 +1,4 @@
 
-/* =================================
-   IMAGE CAROUSEL
-================================= */
-
-// IMAGE ARRAY
-
 let image = [
     "i1.png",
     "11.png",
@@ -16,7 +10,6 @@ let image = [
 let currentSlide = 0;
 
 
-// GET HTML ELEMENTS
 
 let heroBackground = document.getElementById("hero-background");
 
